@@ -1,19 +1,8 @@
-import copy
-# a = [10, 20]
-# b = a.copy()
-# print(a == b)
-# print(a is b)
-# b[0] = 99
-# print(a, b)
+# 일반 반복문으로 제곱 리스트를 만듭니다.
+squares = []
+for n in range(1, 6):
+    squares.append(n ** 2)
+print(squares)
 
-original = [10, 20, [1, 2], [3, 4]]
-# 얕은 복사: 내부 리스트는 공유합니다.
-shallow = original.copy()
-print(shallow)
-shallow[0] = 99
-shallow[2][0] = 88
-print(original)
-
-deep = copy.deepcopy(original)
-deep[2][1] = 77
-print(original)
+print([n ** 2 for n in range(1, 6)])
+print([n for n in range(1, 11) if n % 2 == 0])
